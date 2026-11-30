@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.1.4] - 2026-11
+
+### Changed
+- Upgraded the [`moveapps`](https://github.com/movestore/moveapps-sdk-r-package) SDK package to `v1.3.0` ([changes](https://github.com/movestore/moveapps-sdk-r-package/blob/v1.3.0/CHANGELOG.md))
+    - A run without an open UI, e.g. a scheduled run, now uses the settings you stored: MoveApps opens the App in a headless browser, and the App stores its result only once it has started with its stored settings.
+    - If your App fails while it restores its stored settings, the run now fails with a message instead of passing on a result without them. Make sure your App starts with every setting a user can store.
+    - An artifact written while rendering (e.g. in `renderPlot()`) is no longer stored with 0 bytes when the App's UI is opened with stored settings.
+    - Your fork keeps its own `renv.lock` (not synced). On MoveApps the SDK comes from the platform, not from this lock; to use `v1.3.0` locally, run `renv::install("movestore/moveapps-sdk-r-package@v1.3.0")` and `renv::snapshot()`.
+
 ## [4.1.3] - 2026-11
 
 ### Changed

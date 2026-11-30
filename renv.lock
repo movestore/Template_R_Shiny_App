@@ -1301,7 +1301,7 @@
     },
     "moveapps": {
       "Package": "moveapps",
-      "Version": "1.2.0",
+      "Version": "1.3.0",
       "Source": "GitHub",
       "Title": "SDK for App Developing on MoveApps",
       "Authors@R": "person(\"Clemens\", \"Hahn\", , \"clemens@couchbits.com\", role = c(\"aut\", \"cre\"))",
@@ -1330,8 +1330,8 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "movestore",
       "RemoteRepo": "moveapps-sdk-r-package",
-      "RemoteRef": "v1.2.0",
-      "RemoteSha": "2405c89430f3ed82e2cb5a6f6ec90d5555c50bc2"
+      "RemoteRef": "v1.3.0",
+      "RemoteSha": "197c76f97fcaf2bb52d54712e51f1069c1ae8a41"
     },
     "otel": {
       "Package": "otel",
