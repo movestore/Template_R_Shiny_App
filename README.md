@@ -67,6 +67,8 @@ The App should work for any kind of (location) data.
 `Store settings`: click to store the current settings of the App for future Workflow runs.     
 `Restore default settings`: click to restore to the default setting values of the App.
 
+*Optional: this template shows how an App can raise an alert (`moveapps::alert()`, declared by `"alert": {}` in `appspec.json`). Remove both if your App needs no alert.*
+
 ### Changes in output data
 *Specify here how and if the App modifies the input data. Describe clearly what e.g. each additional column means.*
 
