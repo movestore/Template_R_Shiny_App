@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.1.6] - 2026-12
+
+### Changed
+- Upgraded the [`moveapps`](https://github.com/movestore/moveapps-sdk-r-package) SDK package to `v1.3.1` ([changes](https://github.com/movestore/moveapps-sdk-r-package/blob/v1.3.1/CHANGELOG.md))
+    - An App with stored settings no longer computes everything twice, in the run and each time its UI is opened: the page is redirected to the stored settings before the App starts.
+    - Your fork keeps its own `renv.lock` (not synced). On MoveApps the SDK comes from the platform, not from this lock; to use `v1.3.1` locally, run `renv::install("movestore/moveapps-sdk-r-package@v1.3.1")` and `renv::snapshot()`.
+
 ## [4.1.5] - 2026-12
 
 ### Fixed
