@@ -4,7 +4,8 @@
 dotenv::load_dot_env()
 
 # This loads and installs the MoveApps R SDK
-remotes::install_github("movestore/moveapps-sdk-r-package")
+# draft only: alert() is not released yet; v1.4.0 replaces this ref
+remotes::install_github("movestore/moveapps-sdk-r-package", ref = "feature/1341-alert")
 moveapps::logger.init()
 moveapps::clearRecentOutput()
 
