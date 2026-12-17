@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.1.7] - 2026-12
+
+### Changed
+- Upgraded the [`moveapps`](https://github.com/movestore/moveapps-sdk-r-package) SDK package to `v1.3.2` ([changes](https://github.com/movestore/moveapps-sdk-r-package/blob/v1.3.2/CHANGELOG.md))
+    - A changed setting shows up in the UI before the App output is stored. Before, the UI waited for it. Plots and texts inside `renderUI()` can still follow after the App output.
+    - "Saving the result…" appears while storing the App output takes longer than a second.
+- Upgraded `shiny` to `v1.16.0` ([changes](https://github.com/rstudio/shiny/releases/tag/v1.16.0)): every output shows a loading indicator by default while it is calculated.
+- Your fork keeps its own `renv.lock` (not synced). On MoveApps the SDK comes from the platform, not from this lock; to use both versions locally, run `renv::install(c("shiny@1.16.0", "movestore/moveapps-sdk-r-package@v1.3.2"))` and `renv::snapshot()`.
+
 ## [4.1.6] - 2026-12
 
 ### Changed
